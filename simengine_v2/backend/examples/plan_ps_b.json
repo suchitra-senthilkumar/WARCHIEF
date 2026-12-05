@@ -1,0 +1,50 @@
+{
+ "name": "Giants tank, hogs follow, heal + rage",
+ "deployments": [
+  {
+   "troop": "giant",
+   "count": 6,
+   "x": 3,
+   "y": 21,
+   "at": 0,
+   "spread": 1.0
+  },
+  {
+   "troop": "hog_rider",
+   "count": 10,
+   "x": 3,
+   "y": 21,
+   "at": 4,
+   "spread": 1.0
+  }
+ ],
+ "spells": [
+  {
+   "spell": "heal",
+   "x": 14,
+   "y": 21,
+   "at": 8
+  },
+  {
+   "spell": "rage",
+   "x": 19,
+   "y": 21,
+   "at": 12
+  }
+ ],
+ "funnel": [
+  [
+   3,
+   21
+  ],
+  [
+   12,
+   21
+  ],
+  [
+   21,
+   21
+  ]
+ ],
+ "funnel_width": 5
+}

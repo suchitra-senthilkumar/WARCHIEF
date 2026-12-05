@@ -1,0 +1,29 @@
+{
+ "name": "C: giants + barbarians + rage",
+ "deployments": [
+  {
+   "troop": "giant",
+   "count": 8,
+   "x": 3,
+   "y": 21,
+   "at": 0,
+   "spread": 1.0
+  },
+  {
+   "troop": "barbarian",
+   "count": 30,
+   "x": 3,
+   "y": 21,
+   "at": 3,
+   "spread": 1.5
+  }
+ ],
+ "spells": [
+  {
+   "spell": "rage",
+   "x": 17,
+   "y": 21,
+   "at": 14
+  }
+ ]
+}

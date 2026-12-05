@@ -1,0 +1,23 @@
+{
+  "tag": "#DEMO0001",
+  "name": "Demo Chief",
+  "town_hall": 16,
+  "clan_tag": "#DEMO_CLAN",
+  "troops": {
+    "hog_rider": 13,
+    "giant": 12,
+    "barbarian": 12,
+    "balloon": 11
+  },
+  "spells": {
+    "heal": 10,
+    "rage": 6,
+    "freeze": 7
+  },
+  "heroes": {
+    "barbarian_king": 95,
+    "archer_queen": 95,
+    "grand_warden": 70,
+    "royal_champion": 45
+  }
+}

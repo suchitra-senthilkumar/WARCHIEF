@@ -1,0 +1,221 @@
+{
+ "_note": "PLACEHOLDER NUMBERS, tuned so plans differ clearly on the sample bases. Replace with real values for your Town Hall level from game data before quoting any result. speed = tiles/s, range = tiles from the building edge. inferno_tower ramps from dps to dps_max over ramp_time seconds on one target. clan_castle spawns defenders when an attacker comes within trigger_range.",
+ "troops": {
+  "hog_rider": {
+   "hp": 1000,
+   "dps": 90,
+   "speed": 2.0,
+   "range": 0.8,
+   "target": "defenses",
+   "movement": "jump",
+   "housing": 5
+  },
+  "giant": {
+   "hp": 2500,
+   "dps": 50,
+   "speed": 1.2,
+   "range": 1.0,
+   "target": "defenses",
+   "movement": "ground",
+   "housing": 5
+  },
+  "barbarian": {
+   "hp": 200,
+   "dps": 40,
+   "speed": 1.6,
+   "range": 0.6,
+   "target": "any",
+   "movement": "ground",
+   "housing": 1
+  },
+  "balloon": {
+   "hp": 700,
+   "dps": 120,
+   "speed": 1.0,
+   "range": 0.6,
+   "target": "defenses",
+   "movement": "air",
+   "housing": 5
+  },
+  "cc_troop": {
+   "hp": 500,
+   "dps": 32,
+   "speed": 1.6,
+   "range": 3,
+   "target": "attackers",
+   "movement": "ground",
+   "housing": 0
+  }
+ },
+ "buildings": {
+  "town_hall": {
+   "hp": 4000,
+   "size": 4,
+   "is_town_hall": true
+  },
+  "cannon": {
+   "hp": 900,
+   "size": 3,
+   "is_defense": true,
+   "dps": 54,
+   "range": 9,
+   "hits": "ground"
+  },
+  "archer_tower": {
+   "hp": 850,
+   "size": 3,
+   "is_defense": true,
+   "dps": 46,
+   "range": 10,
+   "hits": "both"
+  },
+  "wizard_tower": {
+   "hp": 1100,
+   "size": 3,
+   "is_defense": true,
+   "dps": 34,
+   "range": 7,
+   "hits": "both",
+   "splash": 1.0
+  },
+  "mortar": {
+   "hp": 900,
+   "size": 3,
+   "is_defense": true,
+   "dps": 23,
+   "range": 11,
+   "min_range": 4,
+   "hits": "ground",
+   "splash": 1.5
+  },
+  "air_defense": {
+   "hp": 1000,
+   "size": 3,
+   "is_defense": true,
+   "dps": 138,
+   "range": 10,
+   "hits": "air"
+  },
+  "gold_storage": {
+   "hp": 1500,
+   "size": 3
+  },
+  "elixir_storage": {
+   "hp": 1500,
+   "size": 3
+  },
+  "barracks": {
+   "hp": 600,
+   "size": 3
+  },
+  "laboratory": {
+   "hp": 700,
+   "size": 3
+  },
+  "army_camp": {
+   "hp": 400,
+   "size": 4
+  },
+  "inferno_tower": {
+   "hp": 1500,
+   "size": 2,
+   "is_defense": true,
+   "dps": 14,
+   "dps_max": 135,
+   "ramp_time": 6,
+   "range": 9,
+   "hits": "both"
+  },
+  "scattershot": {
+   "hp": 1300,
+   "size": 3,
+   "is_defense": true,
+   "dps": 36,
+   "range": 10,
+   "min_range": 3,
+   "hits": "both",
+   "splash": 2.0
+  },
+  "x_bow": {
+   "hp": 1500,
+   "size": 3,
+   "is_defense": true,
+   "dps": 40,
+   "range": 11,
+   "hits": "both"
+  },
+  "air_sweeper": {
+   "hp": 800,
+   "size": 2,
+   "is_defense": true,
+   "dps": 18,
+   "range": 12,
+   "hits": "air"
+  },
+  "bomb_tower": {
+   "hp": 1100,
+   "size": 3,
+   "is_defense": true,
+   "dps": 27,
+   "range": 6,
+   "hits": "ground",
+   "splash": 1.5
+  },
+  "eagle_artillery": {
+   "hp": 2000,
+   "size": 4,
+   "is_defense": true,
+   "dps": 22,
+   "range": 30,
+   "min_range": 7,
+   "hits": "ground",
+   "splash": 2.0
+  },
+  "clan_castle": {
+   "hp": 1200,
+   "size": 3,
+   "spawn": {
+    "troop": "cc_troop",
+    "count": 4,
+    "trigger_range": 8
+   }
+  }
+ },
+ "walls": {
+  "hp": 1000
+ },
+ "traps": {
+  "giant_bomb": {
+   "damage": 300,
+   "trigger_radius": 1.0,
+   "blast_radius": 2.0,
+   "hits": "ground"
+  },
+  "air_bomb": {
+   "damage": 200,
+   "trigger_radius": 2.0,
+   "blast_radius": 2.0,
+   "hits": "air"
+  }
+ },
+ "spells": {
+  "heal": {
+   "radius": 4.5,
+   "duration": 10,
+   "heal_per_sec": 60,
+   "housing": 2
+  },
+  "rage": {
+   "radius": 3.5,
+   "duration": 10,
+   "dps_mult": 1.5,
+   "speed_mult": 1.3,
+   "housing": 2
+  },
+  "freeze": {
+   "radius": 3.5,
+   "duration": 5,
+   "housing": 1
+  }
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "name": "Hogs from the left with funnel, heal and freeze",
+ "deployments": [
+  {
+   "troop": "hog_rider",
+   "count": 16,
+   "x": 3,
+   "y": 21,
+   "at": 0,
+   "spread": 1.0
+  }
+ ],
+ "spells": [
+  {
+   "spell": "heal",
+   "x": 14,
+   "y": 21,
+   "at": 5
+  },
+  {
+   "spell": "freeze",
+   "x": 19,
+   "y": 19,
+   "at": 9
+  }
+ ],
+ "funnel": [
+  [
+   3,
+   21
+  ],
+  [
+   12,
+   21
+  ],
+  [
+   21,
+   21
+  ]
+ ],
+ "funnel_width": 5
+}

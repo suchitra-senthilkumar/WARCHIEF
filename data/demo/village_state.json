@@ -1,0 +1,28 @@
+{
+  "town_hall": 16,
+  "builders": [
+    {"id": 1, "busy_until_hours": 3},
+    {"id": 2, "busy_until_hours": 0}
+  ],
+  "laboratory_busy_until_hours": 0,
+  "resources": {
+    "gold": 12000000,
+    "elixir": 9000000,
+    "dark_elixir": 180000
+  },
+  "storage_caps": {
+    "gold": 24000000,
+    "elixir": 24000000,
+    "dark_elixir": 400000
+  },
+  "war_windows": [
+    {"start_hours": 48, "end_hours": 72}
+  ],
+  "wish_list": [
+    "archer_queen",
+    "inferno_tower",
+    "scattershot",
+    "x_bow",
+    "heal"
+  ]
+}

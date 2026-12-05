@@ -1,0 +1,14 @@
+{
+ "name": "A: hog riders only",
+ "deployments": [
+  {
+   "troop": "hog_rider",
+   "count": 16,
+   "x": 3,
+   "y": 21,
+   "at": 0,
+   "spread": 1.0
+  }
+ ],
+ "spells": []
+}
